@@ -1,0 +1,22 @@
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local data and logs (never commit survey data)
+data/
+logs/
+*.csv
+*.xlsx
+*.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
