@@ -1,4 +1,4 @@
-# research-data-pipeline
+# Research-data-pipeline
 
 A small ELT pipeline: SurveyCTO API -> PostgreSQL `raw` schema -> PostgreSQL `clean` schema.
 
